@@ -149,6 +149,7 @@ class CachingUserRepository : IUserRepository, ICachingDecorator { }
 
 - .NET 6.0 или новее
 - Microsoft.Extensions.DependencyInjection
+- Scrutor
 
 ## Рекомендации
 
